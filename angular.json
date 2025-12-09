@@ -36,6 +36,13 @@
             "production": {
               "budgets": [
                 {
+    "type": "bundle",
+    "name": "main",
+    "baseline": "1mb",
+    "maximumWarning": "1.5mb",
+    "maximumError": "2mb"
+  },
+                {
                   "type": "initial",
                   "maximumWarning": "500kb",
                   "maximumError": "1mb"

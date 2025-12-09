@@ -1,0 +1,21 @@
+<h1>Tic Tac Toe</h1>
+
+<div class="status">
+    <p *ngIf="winner; else nextPlayer">
+        Winner: {{winner}}
+    </p>
+    <ng-template #nextPlayer>
+        <p>Next Player: {{ xIsNext ? 'X' : 'O' }}</p>
+    </ng-template>
+    <button nbButton outline status="danger" (click)="newGame()">New Game</button>
+</div>
+
+<main>
+    <app-square 
+        *ngFor="let square of squares; let i = index" 
+        [value]="square" 
+        (click)="makeMove(i)">
+    </app-square>
+</main>
+
+
